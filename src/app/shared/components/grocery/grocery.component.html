@@ -1,0 +1,14 @@
+<p>grocery works!</p>
+<ul class="list-group">
+    <li *ngFor="let grocery of groceryArr"
+    class="list-group-item d-flex justify-content-between">
+    <strong>{{grocery.groceryItem}}
+ </strong>
+<div>
+    <button class="btn btn-sm btn-outline-info mr-2">Edit</button>
+        <button class="btn btn-sm btn-outline-danger">Remove</button>
+
+</div>
+</li>
+</ul>
+

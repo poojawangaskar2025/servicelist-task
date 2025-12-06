@@ -1,0 +1,13 @@
+<p>statlist works!</p>
+<ul class="list-group">
+    <li *ngFor="let statelist of statelistArr"
+    class="list-group-item d-flex justify-content-between">
+    <strong>{{statelist.statename}}
+ </strong>
+<div>
+    <button class="btn btn-sm btn-outline-info mr-2">Edit</button>
+        <button class="btn btn-sm btn-outline-danger">Remove</button>
+
+</div>
+</li>
+</ul>
